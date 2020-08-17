@@ -15,3 +15,5 @@ Often the `-oX` option can be handy to export results in XML format.
 
 nmap can be easily imported on pythonh scripts, thus having the possibility to manipulate nmap scan results programmatically.
 You can use `python-nmap` available here: [https://pypi.org/project/python-nmap/](https://pypi.org/project/python-nmap/)
+
+Enumerate a machine for SAMBA shares `nmap -p 445 --script=smb-enum-shares.nse,smb-enum-users.nse <TARGET_IP/HOST>`
