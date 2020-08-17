@@ -17,3 +17,4 @@ nmap can be easily imported on pythonh scripts, thus having the possibility to m
 You can use `python-nmap` available here: [https://pypi.org/project/python-nmap/](https://pypi.org/project/python-nmap/)
 
 Enumerate a machine for SAMBA shares `nmap -p 445 --script=smb-enum-shares.nse,smb-enum-users.nse <TARGET_IP/HOST>`
+connecting then to a samba target you can just use `smbclient //<TARGET_IP/HOST>/xxxx` if you run on linux.
